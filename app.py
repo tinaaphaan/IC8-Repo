@@ -23,6 +23,11 @@ chocolates = [
         "image": "https://m.media-amazon.com/images/I/61-pg5u+9pL.jpg",
         "price": 6.49
     }
+    {
+        "name": "Dubai Chocolate",
+        "image": "https://m.media-amazon.com/images/I/61-pg5u+9pL.jpg",
+        "price": 12.49
+    }
 ]
 
 @app.route('/chocolates', methods=['GET'])
